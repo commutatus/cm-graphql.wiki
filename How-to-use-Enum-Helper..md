@@ -9,11 +9,11 @@ NOTE: GraphQL enum names are automatically generated in the format `<Model Name>
 
 examples:
 ```ruby
-field :listing_type, Types::EnumHelpers.enum_from_model(Listing, 'listing_type')
+field :listing_type, Types::EnumHelpers.enum_from_model(Listing, 'listing_type'), null: true
 ```
 
 ```ruby
-field :listing_type, Types::EnumHelpers.enum_from_model(Listing, 'listing_type', graphql_enum_name: 'MyCustomName')
+field :listing_type, Types::EnumHelpers.enum_from_model(Listing, 'listing_type', graphql_enum_name: 'MyCustomName'), null: true
 ```
 
 2. Create Enum from Array
@@ -23,5 +23,5 @@ Use `enum_from_array` to build a GraphQL Enum from an array of values.
 - second argument is graphql name for this.
 
 ```ruby
-field :status, Types::EnumHelpers.enum_from_array(%w[draft published archived], 'StatusEnum')
+field :status, Types::EnumHelpers.enum_from_array(%w[draft published archived], 'StatusEnum'), null: true
 ```
