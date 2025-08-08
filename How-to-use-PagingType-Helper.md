@@ -8,11 +8,15 @@ Arguments:
 
 NOTE: GraphQL Paging Type Name will be automatically generated in the format `<Model Name>PagingType` but can be customized.
 
-NOTE: If Record Data Type is not provided, it will be use in the format `<Model Name>Type` Object.
+NOTE: If Record Data Type is not provided, it will use the object type in the format `Types::Objects::<Model Name>Type`.
 
 examples:
 ```ruby
 Types::PagingTypeHelper.paging_type_for_model(model: Course, record_data_type: Types::Objects::Course)
+```
+
+```ruby
+Types::PagingTypeHelper.paging_type_for_model(model: Course, record_data_type: Types::Objects::Course, graphql_type_name: 'CustomCoursePagingType')
 ```
 
 - To create a reusable create a initializer in `config/initializers/graphql_paging_type_autogen.rb`
