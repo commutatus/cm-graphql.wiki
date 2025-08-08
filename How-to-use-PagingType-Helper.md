@@ -4,7 +4,7 @@ Use `paging_type_for_model` to build a GraphQL Paging Type.
 Arguments:
 - `model`: ActiveRecord Model Name.
 - `record_data_type`: GraphQL Type for the record data.
-- `graphql_paging_type_name:` can be provided to customize the GraphQL type name.
+- `graphql_type_name:` can be provided to customize the GraphQL type name.
 
 NOTE: GraphQL Paging Type Name will be automatically generated in the format `<Model Name>PagingType` but can be customized.
 
