@@ -19,7 +19,7 @@ Types::PagingTypeHelper.paging_type_for_model(model: Course, record_data_type: T
 Types::PagingTypeHelper.paging_type_for_model(model: Course, record_data_type: Types::Objects::Course, graphql_type_name: 'CustomCoursePagingType')
 ```
 
-- To create a reusable create a initializer in `config/initializers/graphql_paging_type_autogen.rb`
+- To create a reusable Type create a initializer in `config/initializers/graphql_paging_type_autogen.rb`
 ```ruby
 Rails.application.config.to_prepare do
   Types::CoursePagingType = Types::PagingTypeHelper.paging_type_for_model(model: Course, record_data_type: Types::Objects::Course)
